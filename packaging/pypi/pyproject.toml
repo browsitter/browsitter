@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "browsitter"
+version = "0.0.1"
+description = "A babysitter for your browser. Name reserved: the project is in its design stage."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+authors = [{ name = "Víctor Saldaña" }]
+classifiers = ["Development Status :: 1 - Planning"]
+
+[project.urls]
+Homepage = "https://github.com/vsaldana/browsitter"
+Repository = "https://github.com/vsaldana/browsitter"

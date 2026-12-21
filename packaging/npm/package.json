@@ -1,0 +1,14 @@
+{
+  "name": "browsitter",
+  "version": "0.0.1",
+  "description": "A babysitter for your browser. Name reserved: the project is in its design stage.",
+  "license": "Apache-2.0",
+  "author": "Víctor Saldaña",
+  "homepage": "https://github.com/vsaldana/browsitter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vsaldana/browsitter.git"
+  },
+  "keywords": ["mcp", "browser-automation", "ai-agents", "password-vault"],
+  "files": ["README.md"]
+}
