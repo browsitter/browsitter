@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Browsitter</title>
+  <desc id="desc">A babysitter for your browser. Local. Open source. Human-approved sign-ins.</desc>
+  <rect width="1280" height="640" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#171717" stop-opacity=".41"/>
+      <stop offset=".51" stop-color="#171717" stop-opacity=".24"/>
+      <stop offset=".81" stop-color="#171717" stop-opacity="0"/>
+    </linearGradient>
+    <g id="wave" fill="none" stroke="url(#fade)" stroke-width="1.9" stroke-linecap="round" stroke-dasharray=".1 6.5">
+      <path d="M-16 435 C180 409  205 -115 418 166 L540 240"/>
+      <path d="M-16 428 C180 397  205 -100 418 170 L540 240"/>
+      <path d="M-16 420 C180 386  205 -86 418 174 L540 240"/>
+      <path d="M-16 413 C180 374  205 -71 418 177 L540 240"/>
+      <path d="M-16 405 C180 362  205 -56 418 181 L540 240"/>
+      <path d="M-16 398 C180 351  205 -42 418 185 L540 240"/>
+      <path d="M-16 390 C180 339  205 -27 418 189 L540 240"/>
+      <path d="M-16 383 C180 327  205 -12 418 192 L540 240"/>
+      <path d="M-16 375 C180 316  205 3 418 196 L540 240"/>
+      <path d="M-16 368 C180 304  205 17 418 200 L540 240"/>
+      <path d="M-16 360 C180 292  205 32 418 204 L540 240"/>
+      <path d="M-16 353 C180 281  205 47 418 207 L540 240"/>
+      <path d="M-16 345 C180 269  205 61 418 211 L540 240"/>
+      <path d="M-16 338 C180 257  205 76 418 215 L540 240"/>
+      <path d="M-16 330 C180 246  205 91 418 219 L540 240"/>
+      <path d="M-16 323 C180 234  205 105 418 222 L540 240"/>
+      <path d="M-16 315 C180 222  205 120 418 226 L540 240"/>
+      <path d="M-16 308 C180 211  205 135 418 230 L540 240"/>
+      <path d="M-16 300 C180 199  205 150 418 234 L540 240"/>
+      <path d="M-16 293 C180 187  205 164 418 237 L540 240"/>
+      <path d="M-16 285 C180 176  205 179 418 241 L540 240"/>
+      <path d="M-16 278 C180 164  205 194 418 245 L540 240"/>
+      <path d="M-16 270 C180 152  205 208 418 249 L540 240"/>
+      <path d="M-16 263 C180 141  205 223 418 252 L540 240"/>
+      <path d="M-16 255 C180 129  205 238 418 256 L540 240"/>
+      <path d="M-16 248 C180 117  205 252 418 260 L540 240"/>
+      <path d="M-16 240 C180 106  205 267 418 264 L540 240"/>
+      <path d="M-16 233 C180 94  205 282 418 267 L540 240"/>
+      <path d="M-16 225 C180 82  205 297 418 271 L540 240"/>
+      <path d="M-16 218 C180 71  205 311 418 275 L540 240"/>
+      <path d="M-16 210 C180 59  205 326 418 279 L540 240"/>
+      <path d="M-16 203 C180 47  205 341 418 282 L540 240"/>
+      <path d="M-16 195 C180 36  205 355 418 286 L540 240"/>
+      <path d="M-16 188 C180 24  205 370 418 290 L540 240"/>
+    </g>
+  </defs>
+  <use href="#wave" transform="translate(0 111) scale(.77 1)"/>
+  <use href="#wave" transform="translate(1280 529) scale(-.77 -1)"/>
+  <g transform="translate(536 51) scale(.40625)">
+    <rect x="64" y="96" width="384" height="320" rx="64" fill="#171717"/>
+    <g fill="#FFFFFF">
+      <circle cx="112" cy="144" r="17"/>
+      <circle cx="176" cy="144" r="17"/>
+      <circle cx="240" cy="144" r="17"/>
+      <path d="M108 204 Q140 217 185 214 Q230 212 256 246 Q282 212 327 214 Q372 217 404 204 L398 279 A71 71 0 0 1 256 279 A71 71 0 0 1 114 279 Z"/>
+      <path d="M226 343 Q256 323 286 343 L256 384 Z"/>
+    </g>
+    <g fill="#171717">
+      <circle cx="192" cy="288" r="32"/>
+      <circle cx="320" cy="288" r="32"/>
+    </g>
+  </g>
+  <g text-anchor="middle" fill="#171717" font-family="'Segoe UI', system-ui, sans-serif">
+    <text x="640" y="361" font-size="124" letter-spacing="-5.5" font-weight="700">Browsitter</text>
+    <text x="640" y="434" font-size="48" letter-spacing="-1.6" font-weight="500">A babysitter for your browser.</text>
+    <text x="640" y="534" fill="#555555" font-size="29" letter-spacing="-.4">Local. Open source. Human-approved sign-ins.</text>
+  </g>
+</svg>
