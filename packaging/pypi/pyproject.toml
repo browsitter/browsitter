@@ -13,5 +13,5 @@ authors = [{ name = "Víctor Saldaña" }]
 classifiers = ["Development Status :: 1 - Planning"]
 
 [project.urls]
-Homepage = "https://github.com/vsaldana/browsitter"
-Repository = "https://github.com/vsaldana/browsitter"
+Homepage = "https://github.com/browsitter/browsitter"
+Repository = "https://github.com/browsitter/browsitter"
